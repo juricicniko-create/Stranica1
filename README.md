@@ -1,6 +1,6 @@
-# 🌐 Ana Horvat — Osobni Portfolio
+# 🌐 Niko Juričić — Osobni Portfolio
 
-Statički web projekt izrađen isključivo u HTML5 i CSS3, bez JavaScripta i vanjskih frameworka. Projekt je izrađen za kolegij "Uvod u web tehnologije" na Tehničkom fakultetu Sveučilišta u Rijeci.
+Statički web projekt izrađen isključivo u HTML5 i CSS3, bez JavaScripta i vanjskih frameworka. Projekt je izrađen za kolegij "Uvod u web tehnologije" na fakultetu IT-a Sveučilišta u Zadru.
 
 ---
 
@@ -15,14 +15,14 @@ portfolio/
 ├── css/
 │   └── style.css     ← Svi stilovi (varijable, layout, responsive)
 ├── img/
-│   ├── ana-horvat.jpg          ← Fotografija za hero sekciju (3:4)
-│   ├── ana-horvat-about.jpg    ← Fotografija za O meni (1:1)
+│   ├── niko-juricic.jpg          ← Fotografija za hero sekciju (3:4)
+│   ├── niko-juricic-about.jpg    ← Fotografija za O meni (1:1)
 │   ├── project-weatherapp.png  ← Screenshot projekta (16:9)
 │   ├── project-todo.png        ← Screenshot projekta (16:9)
 │   ├── project-blog.png        ← Screenshot projekta (16:9)
 │   ├── project-kalkulator.png  ← Screenshot projekta (16:9)
 │   ├── og-image.jpg            ← Open Graph slika (1200×630)
-│   └── cv-ana-horvat.pdf       ← PDF životopis za preuzimanje
+│   └── cv-niko-juricic.pdf       ← PDF životopis za preuzimanje
 └── README.md
 ```
 
@@ -77,7 +77,7 @@ portfolio/
 
 ```bash
 # Kloniraj repozitorij
-git clone https://github.com/anahorvat/portfolio.git
+git clone https://github.com/nikojuricic/portfolio.git
 cd portfolio
 
 # Otvori u pregledniku (bez servera)
